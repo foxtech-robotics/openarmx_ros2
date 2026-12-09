@@ -57,13 +57,10 @@ For details, see [LICENSE_CN.md](LICENSE_CN.md) or visit: http://creativecommons
 ---
 
 ## Contact Us
-
-### Chengdu Changshu Robotics Co., Ltd.
-
-| Contact           | Information                                                                                                  |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| 📧 Email          | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com)                                                      |
-| 📱 Phone / WeChat | +86-17746530375                                                                                              |
-| 🌐 Website        | [https://openarmx.com/](https://openarmx.com/)                                                               |
-| 📍 Address        | Huacheng Machinery Plant, No.11 Xinye 8th Street, West Area, Tianjin Economic-Technological Development Area |
-| 👤 Contact Person | Mr. Wang                                                                                                     |
+### FOXTECH
+| Contact | Information |
+|---------|------|
+| 📧 Email | 844219958@qq.com |
+| 📱 Phone / WeChat | +86‑15222800625 |
+| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
+| 👤 Contact Person | Mr. Zhang |

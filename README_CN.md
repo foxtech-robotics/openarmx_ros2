@@ -26,7 +26,7 @@ OpenArmX 的基础 ROS 2 包，搭配 `openarmx_description`（URDF/xacro/mesh�
 sudo apt-get install python3-vcstool -y
 
 mkdir -p ~/openarmx_ws/src && cd ~/openarmx_ws/src
-git clone https://github.com/openarmx/openarmx_ros2.git
+git clone https://github.com/foxtech-robotics/openarmx_ros2.git
 # 拉取必须的描述包或完整可选包
 vcs import < openarmx_ros2/openarmx_minimal.repos
 # 或者：vcs import < openarmx_ros2/openarmx.repos

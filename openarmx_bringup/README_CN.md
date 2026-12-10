@@ -258,7 +258,6 @@ ros2 topic pub /left_forward_position_controller/commands \
 
 - **Zhang Li** (张力)
 - 公司: Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司)
-- 网站: https://openarmx.com/
 
 ## 版本
 
@@ -272,7 +271,7 @@ ros2 topic pub /left_forward_position_controller/commands \
 
 | 联系方式 | 信息 |
 |---------|------|
-| 📧 邮箱 | 844219958@qq.com |
-| 📱 电话/微信 | +86-15222800625 |
+| 📧 邮箱 | support1@foxtechrobot.com |
+| 📱 电话 / WhatsApp | +86 186 9812 6104 |
 | 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
-| 👤 联系人 | 张先生 |
+| 👤 联系人 | 张女士 |

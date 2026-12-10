@@ -86,3 +86,4 @@ source install/setup.bash
 | 📱 电话 / WhatsApp | +86 186 9812 6104 |
 | 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
 | 👤 联系人 | 张女士 |
+| 🛒 获取 | [购买](https://store.foxtech.com/agility-a2-dual-arm-robotic-research-platform/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [了解更多](https://www.foxtechrobotics.com/agility-a2-dual-arm-robotic-research-platform-based-on-the-openarm.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |

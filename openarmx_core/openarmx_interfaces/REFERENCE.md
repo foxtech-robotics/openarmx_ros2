@@ -267,15 +267,11 @@ ros2 service call /openarmx_right_hardware_params/watchdog \
 ---
 
 ## 📞 Contact Us
-
-### Chengdu Changshu Robotics Co., Ltd.
-**成都长数机器人有限公司**
-
+### FOXTECH
 | Contact | Information |
-|---------|-------------|
-| 📧 Email | openarmrobot@gmail.com |
-| 📱 Phone / WeChat | +86-17746530375 |
-| 🌐 Website | https://openarmx.com/ |
-| 🌐 Documentation | http://docs.openarmx.com/ |
-| 📍 Address | Daochao Robotics Experience Base (Tomorrow City), Tianjin Humanoid Robot Center, Xiqing District, Tianjin, China |
-| 👤 Contact | Mr. Wang |
+|---------|------|
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |
+| 🛒 Get it | [Buy Now](https://store.foxtech.com/agility-a2-dual-arm-robotic-research-platform/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [Learn More](https://www.foxtechrobotics.com/agility-a2-dual-arm-robotic-research-platform-based-on-the-openarm.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |

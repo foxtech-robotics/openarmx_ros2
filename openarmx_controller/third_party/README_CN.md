@@ -80,14 +80,12 @@ right_cartesian_trajectory_controller:
 
 ## 📞 联系我们
 
-### 成都长数机器人有限公司
-**Chengdu Changshu Robotics Co., Ltd.**
+### FOXTECH
 
 | 联系方式 | 信息 |
 |---------|------|
-| 📧 邮箱 | openarmrobot@gmail.com |
-| 📱 电话/微信 | +86-17746530375 |
-| 🌐 官网 | https://openarmx.com/ |
-| 🌐 文档 | http://docs.openarmx.com/ |
-| 📍 地址 | 天津市西青区・稻潮机器人体验基地（明日之城）・天津市人形机器人中心 |
-| 👤 联系人 | 王先生 |
+| 📧 邮箱 | support1@foxtechrobot.com |
+| 📱 电话 / WhatsApp | +86 186 9812 6104 |
+| 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
+| 👤 联系人 | 张女士 |
+| 🛒 获取 | [购买](https://store.foxtech.com/agility-a2-dual-arm-robotic-research-platform/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [了解更多](https://www.foxtechrobotics.com/agility-a2-dual-arm-robotic-research-platform-based-on-the-openarm.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |
